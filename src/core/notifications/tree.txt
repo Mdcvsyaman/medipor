@@ -1,0 +1,12 @@
+core/
+└── notifications/
+    ├── notificationTypes.ts
+    ├── notificationPort.ts
+    ├── notificationEngine.ts
+    ├── channels/
+    │   ├── emailChannel.ts
+    │   ├── smsChannel.ts
+    │   ├── pushChannel.ts
+    │   └── webhookChannel.ts
+    ├── mockNotificationAdapter.ts
+    └── page.tsx

@@ -1,0 +1,10 @@
+core/
+└── payments/
+    ├── paymentTypes.ts
+    ├── paymentPort.ts
+    ├── paymentEngine.ts
+    ├── adapters/
+    │   ├── stripeAdapter.ts
+    │   ├── iyzicoAdapter.ts
+    │   └── mockPaymentAdapter.ts
+    └── page.tsx

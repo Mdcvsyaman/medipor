@@ -1,0 +1,10 @@
+core/
+└── queue/
+    ├── queueTypes.ts
+    ├── queuePort.ts
+    ├── queueEngine.ts
+    ├── adapters/
+    │   ├── inMemoryQueueAdapter.ts
+    │   ├── redisQueueAdapter.ts
+    │   └── mockQueueAdapter.ts
+    └── page.tsx

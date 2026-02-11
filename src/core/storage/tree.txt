@@ -1,0 +1,10 @@
+core/
+└── storage/
+    ├── storageTypes.ts
+    ├── storagePort.ts
+    ├── storageEngine.ts
+    ├── adapters/
+    │   ├── localStorageAdapter.ts
+    │   ├── supabaseStorageAdapter.ts
+    │   └── s3StorageAdapter.ts
+    └── page.tsx

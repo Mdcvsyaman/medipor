@@ -1,0 +1,34 @@
+6. Son roadmap (net, mimariye tam uyumlu)
+Legacy temizliği:
+
+pages/ klasörünü kaldır.
+
+src/page.tsx’i sadeleştir veya kaldır.
+
+Boundary netleştirme:
+
+src/server/ içindeki domain mantığını core’a taşı.
+
+src/types/Tenant.ts gibi domain tiplerini core’a taşı (ilerleyen adım).
+
+Katman rollerini sabitle:
+
+core → domain
+
+features → UI + core orchestrator
+
+hooks → React bağlayıcı
+
+services → application services
+
+server → transport + wiring
+
+components/layout → saf UI
+
+Refinement fazına geç:
+
+core için ortak error standardı
+
+core için ortak logging + metrics standardı
+
+core içinde cross‑module orchestration (auth↔rbac, payments↔audit, notifications↔events, scheduler↔queue, vs.)

@@ -1,0 +1,5 @@
+src/core/tenant/
+    tenantTypes.ts
+    tenantEngine.ts (ileride)
+    tenantPort.ts (ileride)
+    tenantPlan.ts (planConfig buraya taşınacak)

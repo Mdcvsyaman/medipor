@@ -1,0 +1,11 @@
+src/app/patient
+├── layout.tsx
+├── page.tsx
+├── appointments
+│   └── page.tsx
+├── records
+│   └── page.tsx
+├── prescriptions
+│   └── page.tsx
+└── labs
+    └── page.tsx

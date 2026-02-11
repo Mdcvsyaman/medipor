@@ -1,0 +1,10 @@
+core/
+└── replay/
+    ├── replayTypes.ts
+    ├── replayPort.ts
+    ├── replayEngine.ts
+    ├── adapters/
+    │   ├── inMemoryReplayAdapter.ts
+    │   ├── eventSourcedReplayAdapter.ts
+    │   └── mockReplayAdapter.ts
+    └── page.tsx

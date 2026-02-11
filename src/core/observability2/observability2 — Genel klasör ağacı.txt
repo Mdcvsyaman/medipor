@@ -1,0 +1,61 @@
+core/
+└── observability2/
+    ├── incidentCorrelationEngine.ts
+    ├── unifiedEventNormalizer.ts
+    │
+    ├── analysis/
+    │   ├── anomalyDetector.ts
+    │   ├── clusterUtils.ts
+    │   ├── dependencyMapper.ts
+    │   ├── latencyMatrix.ts
+    │   ├── metricOverlay.ts
+    │   ├── rcaEngine.ts
+    │   └── rootCauseTree.ts
+    │
+    ├── export/
+    │   └── exportUtils.ts
+    │
+    ├── playbook/
+    │   └── playbookEngine.ts
+    │
+    ├── remediation/
+    │   └── remediationEngine.ts
+    │
+    ├── security/
+    │   ├── auditLogger.ts
+    │   ├── featureFlags.ts
+    │   ├── jwtUtils.ts
+    │   ├── policyEngine.ts
+    │   ├── rbacClient.ts
+    │   └── roleBootstrap.ts
+    │
+    ├── session/
+    │   ├── sessionPlayer.ts
+    │   └── sessionRecorder.ts
+    │
+    ├── whatif/
+    │   └── whatIfEngine.ts
+    │
+    └── (root)
+        ├── auditLogger.ts
+        ├── audit.ts
+        ├── correlation-engine.ts
+        ├── demo-data.ts
+        ├── EnterpriseObservabilityContainer.tsx
+        ├── EnterpriseObservabilityPanel.tsx
+        ├── event-bus.ts
+        ├── event-schema.ts
+        ├── events.ts
+        ├── ForceDirectedGraph.tsx
+        ├── graph.ts
+        ├── hotspots.ts
+        ├── incidents.ts
+        ├── loaders.ts
+        ├── metrics.ts
+        ├── Observability2.tsx
+        ├── panels.ts
+        ├── replay-engine.ts
+        ├── state.ts
+        ├── stream.ts
+        ├── types.ts
+        └── wire-up.ts

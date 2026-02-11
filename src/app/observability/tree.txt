@@ -1,0 +1,11 @@
+src/app/observability
+├── layout.tsx
+├── page.tsx
+├── logs
+│   └── page.tsx
+├── metrics
+│   └── page.tsx
+├── traces
+│   └── page.tsx
+└── alerts
+    └── page.tsx

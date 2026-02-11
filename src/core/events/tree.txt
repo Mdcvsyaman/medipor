@@ -1,0 +1,10 @@
+core/
+└── events/
+    ├── eventTypes.ts
+    ├── eventPort.ts
+    ├── eventEngine.ts
+    ├── adapters/
+    │   ├── inMemoryEventAdapter.ts
+    │   ├── eventBusAdapter.ts
+    │   └── mockEventAdapter.ts
+    └── page.tsx

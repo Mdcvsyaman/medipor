@@ -1,0 +1,106 @@
+src/app
+├── layout.tsx
+├── page.tsx
+
+├── admin
+│   ├── layout.tsx
+│   └── page.tsx
+
+├── crm
+│   ├── layout.tsx
+│   ├── page.tsx
+│   ├── customers
+│   │   └── page.tsx
+│   ├── tickets
+│   │   └── page.tsx
+│   └── analytics
+│       └── page.tsx
+
+├── drp
+│   ├── layout.tsx
+│   ├── page.tsx
+│   ├── plans
+│   │   └── page.tsx
+│   ├── workflows
+│   │   └── page.tsx
+│   └── analytics
+│       └── page.tsx
+
+├── replay
+│   ├── layout.tsx
+│   ├── page.tsx
+│   ├── sessions
+│   │   └── page.tsx
+│   ├── events
+│   │   └── page.tsx
+│   └── timeline
+│       └── page.tsx
+
+├── smi
+│   ├── layout.tsx
+│   ├── page.tsx
+│   ├── topology
+│   │   └── page.tsx
+│   ├── traffic
+│   │   └── page.tsx
+│   └── latency
+│       └── page.tsx
+
+├── observability
+│   ├── layout.tsx
+│   ├── page.tsx
+│   ├── logs
+│   │   └── page.tsx
+│   ├── metrics
+│   │   └── page.tsx
+│   ├── traces
+│   │   └── page.tsx
+│   └── alerts
+│       └── page.tsx
+
+├── doctor
+│   ├── layout.tsx
+│   ├── page.tsx
+│   ├── patients
+│   │   └── page.tsx
+│   ├── appointments
+│   │   └── page.tsx
+│   ├── records
+│   │   └── page.tsx
+│   └── analytics
+│       └── page.tsx
+
+├── patient
+│   ├── layout.tsx
+│   ├── page.tsx
+│   ├── appointments
+│   │   └── page.tsx
+│   ├── records
+│   │   └── page.tsx
+│   ├── prescriptions
+│   │   └── page.tsx
+│   └── labs
+│       └── page.tsx
+
+├── portal
+│   ├── layout.tsx
+│   ├── page.tsx
+│   ├── profile
+│   │   └── page.tsx
+│   ├── notifications
+│   │   └── page.tsx
+│   └── settings
+│       └── page.tsx
+
+└── auth
+    ├── layout.tsx
+    ├── login
+    │   └── page.tsx
+    ├── register
+    │   └── page.tsx
+    ├── forgot-password
+    │   └── page.tsx
+    ├── reset-password
+    │   └── page.tsx
+    └── verify
+        └── page.tsx

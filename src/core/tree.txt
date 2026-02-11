@@ -1,0 +1,117 @@
+core
+│
+├── crm
+│   ├── crmPort.ts
+│   └── mockCrmAdapter.ts
+│
+├── demo
+│   └── observability
+│
+├── drip
+│   └── dripEngine.ts
+│
+├── drp
+│   └── page.tsx
+│
+├── events
+│   ├── chatContextStore.ts
+│   ├── eventBus.ts
+│   ├── eventTypes.ts
+│   ├── incidentCorrelationEngine.ts
+│   ├── incidentDemoGenerator.ts
+│   └── incidentReplayEngine.ts
+│
+├── logs
+│   ├── logEngine.ts
+│   └── logTypes.ts
+│
+├── metrics
+│   ├── metricsEngine.ts
+│   └── metricsTypes.ts
+│
+├── observability2
+│   ├── incidentCorrelationEngine.ts
+│   ├── unifiedEventNormalizer.ts
+│   │
+│   ├── analysis
+│   │   ├── anomalyDetector.ts
+│   │   ├── clusterUtils.ts
+│   │   ├── dependencyMapper.ts
+│   │   ├── latencyMatrix.ts
+│   │   ├── metricOverlay.ts
+│   │   ├── rcaEngine.ts
+│   │   └── rootCauseTree.ts
+│   │
+│   ├── export
+│   │   └── exportUtils.ts
+│   │
+│   ├── playbook
+│   │   └── playbookEngine.ts
+│   │
+│   ├── remediation
+│   │   └── remediationEngine.ts
+│   │
+│   ├── security
+│   │   ├── auditLogger.ts
+│   │   ├── featureFlags.ts
+│   │   ├── jwtUtils.ts
+│   │   ├── policyEngine.ts
+│   │   ├── rbacClient.ts
+│   │   └── roleBootstrap.ts
+│   │
+│   ├── session
+│   │   ├── sessionPlayer.ts
+│   │   └── sessionRecorder.ts
+│   │
+│   ├── whatif
+│   │   └── whatIfEngine.ts
+│   │
+│   └── (root)
+│       ├── auditLogger.ts
+│       ├── audit.ts
+│       ├── correlation-engine.ts
+│       ├── demo-data.ts
+│       ├── EnterpriseObservabilityContainer.tsx
+│       ├── EnterpriseObservabilityPanel.tsx
+│       ├── event-bus.ts
+│       ├── event-schema.ts
+│       ├── events.ts
+│       ├── ForceDirectedGraph.tsx
+│       ├── graph.ts
+│       ├── hotspots.ts
+│       ├── incidents.ts
+│       ├── loaders.ts
+│       ├── metrics.ts
+│       ├── Observability2.tsx
+│       ├── panels.ts
+│       ├── replay-engine.ts
+│       ├── state.ts
+│       ├── stream.ts
+│       ├── types.ts
+│       └── wire-up.ts
+│
+├── replay
+│   ├── mockReplayAdapter.ts
+│   ├── replayEngine.ts
+│   ├── replayOrchestrator.ts
+│   ├── ReplayPage.tsx
+│   ├── replayPort.ts
+│   └── replayTypes.ts
+│
+├── sla
+│   ├── eventBusSlaAdapter.ts
+│   ├── mockSlaAdapter.ts
+│   ├── slaCalculator.ts
+│   ├── SlaContext.ts
+│   ├── slaEngine.ts
+│   ├── slaOrchestrator.ts
+│   └── slaPort.ts
+│
+└── tracing
+    ├── eventBusTracingAdapter.ts
+    ├── mockTracingAdapter.ts
+    ├── span.ts
+    ├── traceContext.ts
+    ├── traceOrchestrator.ts
+    ├── tracingEngine.ts
+    └── tracingPort.ts

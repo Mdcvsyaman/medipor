@@ -1,0 +1,10 @@
+core/
+└── feature-flags/
+    ├── featureFlagTypes.ts
+    ├── featureFlagPort.ts
+    ├── featureFlagEngine.ts
+    ├── adapters/
+    │   ├── inMemoryFeatureFlagAdapter.ts
+    │   ├── remoteFeatureFlagAdapter.ts
+    │   └── mockFeatureFlagAdapter.ts
+    └── page.tsx

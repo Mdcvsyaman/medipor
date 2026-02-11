@@ -1,0 +1,10 @@
+core/
+└── audit/
+    ├── auditTypes.ts
+    ├── auditPort.ts
+    ├── auditEngine.ts
+    ├── adapters/
+    │   ├── inMemoryAuditAdapter.ts
+    │   ├── dbAuditAdapter.ts
+    │   └── mockAuditAdapter.ts
+    └── page.tsx

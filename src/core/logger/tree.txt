@@ -1,0 +1,10 @@
+core/
+└── logger/
+    ├── loggerTypes.ts
+    ├── loggerPort.ts
+    ├── loggerEngine.ts
+    ├── adapters/
+    │   ├── consoleLoggerAdapter.ts
+    │   ├── fileLoggerAdapter.ts
+    │   └── mockLoggerAdapter.ts
+    └── page.tsx

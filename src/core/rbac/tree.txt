@@ -1,0 +1,10 @@
+core/
+└── rbac/
+    ├── rbacTypes.ts
+    ├── rbacPort.ts
+    ├── rbacEngine.ts
+    ├── adapters/
+    │   ├── inMemoryRbacAdapter.ts
+    │   ├── staticRbacAdapter.ts
+    │   └── mockRbacAdapter.ts
+    └── page.tsx

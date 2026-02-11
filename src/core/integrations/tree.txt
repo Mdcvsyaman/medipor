@@ -1,0 +1,11 @@
+core/
+└── integrations/
+    ├── integrationTypes.ts
+    ├── integrationPort.ts
+    ├── integrationEngine.ts
+    ├── adapters/
+    │   ├── ehrAdapter.ts
+    │   ├── hisAdapter.ts
+    │   ├── pacsAdapter.ts
+    │   └── mockIntegrationAdapter.ts
+    └── page.tsx

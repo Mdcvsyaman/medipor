@@ -1,0 +1,10 @@
+core/
+└── config/
+    ├── configTypes.ts
+    ├── configPort.ts
+    ├── configEngine.ts
+    ├── adapters/
+    │   ├── envConfigAdapter.ts
+    │   ├── staticConfigAdapter.ts
+    │   └── mockConfigAdapter.ts
+    └── page.tsx

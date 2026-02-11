@@ -1,0 +1,10 @@
+core/
+└── cache/
+    ├── cacheTypes.ts
+    ├── cachePort.ts
+    ├── cacheEngine.ts
+    ├── adapters/
+    │   ├── inMemoryCacheAdapter.ts
+    │   ├── redisCacheAdapter.ts
+    │   └── mockCacheAdapter.ts
+    └── page.tsx

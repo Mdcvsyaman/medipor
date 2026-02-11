@@ -1,0 +1,10 @@
+core/
+└── validation/
+    ├── validationTypes.ts
+    ├── validationPort.ts
+    ├── validationEngine.ts
+    ├── adapters/
+    │   ├── zodValidationAdapter.ts
+    │   ├── yupValidationAdapter.ts
+    │   └── mockValidationAdapter.ts
+    └── page.tsx

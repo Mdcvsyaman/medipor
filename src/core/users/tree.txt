@@ -1,0 +1,9 @@
+core/
+└── users/
+    ├── userTypes.ts
+    ├── userPort.ts
+    ├── userEngine.ts
+    ├── userPreferences.ts
+    ├── userSettings.ts
+    ├── mockUserAdapter.ts
+    └── page.tsx

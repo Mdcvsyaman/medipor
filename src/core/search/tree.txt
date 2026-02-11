@@ -1,0 +1,10 @@
+core/
+└── search/
+    ├── searchTypes.ts
+    ├── searchPort.ts
+    ├── searchEngine.ts
+    ├── adapters/
+    │   ├── keywordSearchAdapter.ts
+    │   ├── vectorSearchAdapter.ts
+    │   └── mockSearchAdapter.ts
+    └── page.tsx

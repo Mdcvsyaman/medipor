@@ -1,0 +1,12 @@
+src/app/auth
+├── layout.tsx
+├── login
+│   └── page.tsx
+├── register
+│   └── page.tsx
+├── forgot-password
+│   └── page.tsx
+├── reset-password
+│   └── page.tsx
+└── verify
+    └── page.tsx

@@ -1,0 +1,10 @@
+core/
+└── ai/
+    ├── aiTypes.ts
+    ├── aiPort.ts
+    ├── aiEngine.ts
+    ├── adapters/
+    │   ├── openaiAdapter.ts
+    │   ├── localEmbeddingAdapter.ts
+    │   └── mockAiAdapter.ts
+    └── page.tsx

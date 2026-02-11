@@ -1,0 +1,10 @@
+core/
+└── security/
+    ├── securityTypes.ts
+    ├── securityPort.ts
+    ├── securityEngine.ts
+    ├── adapters/
+    │   ├── jwtSecurityAdapter.ts
+    │   ├── hashSecurityAdapter.ts
+    │   └── mockSecurityAdapter.ts
+    └── page.tsx

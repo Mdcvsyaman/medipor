@@ -1,0 +1,179 @@
+medipor/
+  package.json
+  tsconfig.json
+  next.config.js
+  README.md
+
+  public/
+    media/...
+
+  pages/           ← KALDIRILACAK (legacy, boş api)
+    api/...
+
+  src/
+    app/           ← App Router, route + layout + page katmanı
+      admin/...
+      doctor/...
+      patient/...
+      portal/...
+      replay/...
+      smi/...
+      observability/...
+      drp/...
+      crm/...
+      ...
+
+    core/          ← STABİL DOMAIN PAKETİ (engine + port + types + adapters)
+      ai/
+      audit/
+      auth/
+      cache/
+      config/
+      crm/
+      demo/
+      drip/
+      drp/
+      events/
+      feature-flags/
+      integrations/
+      logger/
+      logs/
+      metrics/
+      notifications/
+      observability2/
+      payments/
+      queue/
+      rbac/
+      replay/
+      scheduler/
+      search/
+      security/
+      sla/
+      storage/
+      tracing/
+      users/
+      validation/
+
+    components/    ← Saf UI kit + layout bileşenleri
+
+    features/      ← UI + core engine orchestrator feature modülleri
+      admin/
+      observability1/
+      observability2/
+      replay/
+      patient/
+      doctor/
+      hotspots/
+      ...
+
+    hooks/         ← core engine’lerini React tarafına bağlayan hook’lar
+
+    layout/        ← PortalLayout vb. UI shell/layout
+
+    lib/           ← environment, mock’lar, translations, shared helpers
+
+    server/        ← server-side wiring + config (domain mantığı buradan temizlenecek)
+
+    services/      ← core engine’lerini birleştiren application services
+
+    smi/           ← SMI/observability özel engine (ileride core ile hizalanabilir)
+
+    types/         ← global tipler (özellikle Tenant → uzun vadede core’a taşınacak)
+
+    page.tsx       ← App Router ile çakışmaması için sadeleştirilecek/kaldırılacak
+
+
+
+Final mimari fotoğraf (root tree’nin güncellenmiş hali)
+
+medipor/
+  public/
+  src/
+    app/
+    components/
+    core/
+      tenant/
+        tenantTypes.ts
+        tenantPlan.ts
+      rbac/
+        rbacConfig.ts
+        roleResolver.ts
+      ... diğer tüm core modülleri
+    features/
+    hooks/
+    layout/
+    lib/
+    server/
+      verifyJwt.ts
+      ... sadece transport/config
+    services/
+    smi/
+    types/
+      ... UI/global types (Tenant artık burada değil)
+
+
+Taşıma sonrası oluşacak FİNAL klasör yapısı (kopyala‑yapıştır)
+Aşağıdaki yapı Medipor’un nihai, temiz, domain‑driven, future‑proof root tree’sidir.
+
+medipor/
+  public/
+  src/
+    app/
+      ... (App Router sayfaları)
+    components/
+      ... (UI kit)
+    core/
+      ai/
+      audit/
+      auth/
+      cache/
+      config/
+      crm/
+      demo/
+      drip/
+      drp/
+      events/
+      feature-flags/
+      integrations/
+      logger/
+      logs/
+      metrics/
+      notifications/
+      observability2/
+      payments/
+      queue/
+      rbac/
+        rbacConfig.ts
+        roleResolver.ts
+        ... diğer rbac dosyaları
+      replay/
+      scheduler/
+      search/
+      security/
+      sla/
+      storage/
+      tracing/
+      users/
+      validation/
+      tenant/
+        tenantTypes.ts
+        tenantPlan.ts
+    features/
+      ... (UI + core orchestrator)
+    hooks/
+      ... (React bağlayıcıları)
+    layout/
+      ... (UI shell)
+    lib/
+      ... (helpers, environment, translations)
+    server/
+      auth/
+        verifyJwt.ts
+      ... (sadece transport/config)
+    services/
+      ... (application services)
+    smi/
+      ... (SMI engine)
+    types/
+      ... (UI/global types — Tenant artık burada değil)
+
